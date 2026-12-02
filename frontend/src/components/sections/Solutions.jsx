@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   XCircle,
   Building2,
-  Sparkles,
   Globe2
 } from 'lucide-react';
 import { TRADE_STATS } from '../../constants/tradeStats';
@@ -18,12 +17,6 @@ export default function Solutions({ onOpenAuth }) {
       <div className="section-container">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full badge-accent mb-3 shadow-xs">
-            <Sparkles size={13} className="text-amber" />
-            <span className="text-xs font-bold text-accent-hover uppercase tracking-wider">
-              Integrated Export Platform
-            </span>
-          </div>
           <h2 className="type-h2 type-display mb-3.5 text-navy">
             Stop Guessing Where to Export. Scale with Verified Intelligence.
           </h2>

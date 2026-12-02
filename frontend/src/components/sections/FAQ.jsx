@@ -23,10 +23,6 @@ const faqs = [
     a: 'GlobeX is built specifically for Indian exporters. We focus on outbound export intelligence from India, provide AI-generated market entry reports, and offer pricing in INR. Our platform combines market analysis, buyer discovery, and competitor tracking in a single tool.',
   },
   {
-    q: 'Is there a free trial?',
-    a: 'Yes. All plans include a 14-day free trial with full access to platform features. No credit card is required to start your trial.',
-  },
-  {
     q: 'How do you handle data privacy and security?',
     a: 'GlobeX uses enterprise-grade encryption for data in transit and at rest. We follow strict data privacy practices and do not share your research data or business information with third parties.',
   },
