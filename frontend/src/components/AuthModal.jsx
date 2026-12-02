@@ -321,7 +321,7 @@ export default function AuthModal({ isOpen, onClose, initialTab = 'signup' }) {
             : 'Welcome back'}
         </h2>
         <p className="text-[12px] text-muted mb-4">
-          {tab === 'signup' ? 'Start your free trial — no credit card required.'
+          {tab === 'signup' ? 'Create an account to start analyzing export markets.'
             : tab === 'forgot' ? 'Enter your account email to request a reset link.'
             : tab === 'reset' ? 'Paste the code from the reset email and choose a new password.'
             : 'Sign in to continue to GlobeX.'}

@@ -5,10 +5,6 @@ export default function FinalCTA({ onOpenAuth }) {
   return (
     <section id="contact" className="w-full bg-navy py-14 md:py-16">
       <div className="section-container text-center">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full badge-accent mb-4 text-xs font-bold uppercase tracking-wider">
-          <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-          <span>Risk-Free 14-Day Free Trial</span>
-        </div>
         <h2 className="type-display text-white mb-3.5 text-3xl md:text-[2rem]">
           Start Making Data-Driven Export Decisions
         </h2>
@@ -25,9 +21,6 @@ export default function FinalCTA({ onOpenAuth }) {
             <ArrowRight size={15} />
           </button>
         </div>
-        <p className="text-xs text-faint mt-4">
-          No credit card required · 14-day free trial · Cancel anytime
-        </p>
       </div>
     </section>
   );
