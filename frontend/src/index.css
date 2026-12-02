@@ -41,11 +41,11 @@
   --color-text-primary: #1D2624;
   --color-text-secondary: #3E4B47;
   --color-text-muted: #62716C;
-  --color-text-light: #8A9893;
+  --color-text-light: #66756F;
   --color-ink: #3E4B47;
   --color-soft: #54635E;
   --color-muted: #62716C;
-  --color-faint: #8A9893;
+  --color-faint: #66756F;
 
   /* Semantic colors — muted, badge-safe pairings */
   --color-emerald: #047857;
@@ -203,6 +203,15 @@
   }
 
   /* Shared focus ring: visible, on-brand, never removed */
+  /* Browser surfaces themed from the palette */
+  ::selection { background: var(--color-blue-soft); color: var(--color-navy); }
+  h1, h2, h3 { text-wrap: balance; }
+  table, .tabular { font-variant-numeric: tabular-nums; }
+  html { scrollbar-color: var(--color-line-dark) var(--color-page); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+
   :focus-visible {
     outline: 2px solid var(--color-blue);
     outline-offset: 2px;

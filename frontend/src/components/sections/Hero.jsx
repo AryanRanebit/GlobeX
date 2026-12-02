@@ -68,13 +68,6 @@ export default function Hero({ onSearch }) {
 
           {/* Left: Content & Search */}
           <div className="flex flex-col z-10">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full badge-accent mb-4 w-fit shadow-xs">
-              <span className="flex h-2 w-2 rounded-full bg-amber animate-pulse" />
-              <span className="text-xs font-bold text-accent-hover uppercase tracking-wider">
-                Export Intelligence Platform
-              </span>
-            </div>
-
             <h1 className="type-h1 type-display mb-4 text-navy">
               Identify High-Potential Export Markets and Qualified Buyers in Minutes
             </h1>

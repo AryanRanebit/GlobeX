@@ -20,7 +20,6 @@ export default function DashboardPreview() {
       <div className="section-container">
         <div>
           <div className="text-center mb-10">
-            <span className="type-label text-blue mb-2 block font-semibold uppercase tracking-wider text-xs">Official Trade Data Intelligence</span>
             <h2 className="type-h2 type-display mb-3 text-navy">
               India Apparel & Garment Exports (HS Chapter 62)
             </h2>
