@@ -29,6 +29,16 @@ Source: [UN Comtrade, United Nations Statistics Division](https://comtradeplus.u
 
 Other API modules cover products, compliance lookups, and dashboard summaries. Some dashboard content and seeded business records are demo data. The project does not promise live tariffs, verified company revenue/import volumes, or production-ready export advice.
 
+## Semantic cache performance
+
+The Copilot caches answers by meaning: each question is embedded once, and a match at 0.90 or higher similarity within 24 hours returns the saved answer with no Gemini generation call. The numbers below are measurements from this project, not estimates.
+
+Live run on the deployed app (single run, October 2026): "India ke top export markets kya hai" took 24.6 s on the first ask and 0.8 s on repeat, about 30x faster. A Hinglish paraphrase of the same question hit the cache at 0.86 s.
+
+Local benchmark, 25 November 2026: 4 questions, 8 repeats each, averages per request. Uncached requests averaged 13.35 s, cached requests averaged 0.174 s, about 77x faster, or roughly 98.7% less waiting. 8 of 8 repeats hit the cache. This was run locally because the Render AI service was suspended at the time, so it is not live-site speed. One timed-out attempt was excluded, so the sample is small.
+
+Limit: the cache does not speed up a full market analysis, which takes about 148 s. Product-specific, tool-backed and time-sensitive answers are not cached, so trade figures are never served from a stale entry.
+
 ## Architecture
 
 ```text
